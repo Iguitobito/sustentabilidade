@@ -1,0 +1,113 @@
+/* Essa parte tira as margens padrão do navegador para o site ficar alinhado */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Essa cor de fundo é um branco meio gelo para não cansar a vista */
+body {
+    background-color: #f4f9f4; 
+    color: #333; /* Cor do texto */
+    line-height: 1.6;
+}
+
+/* Aqui configuramos o menu do topo */
+header {
+    background-color: #2e7d32; /* Um verde escuro e bonito */
+    padding: 15px 0;
+    position: fixed; /* Isso faz o menu ficar grudado no topo ao rolar a página */
+    width: 100%;
+    top: 0;
+}
+
+.menu {
+    display: flex; /* Deixa os itens do menu um ao lado do outro */
+    justify-content: center;
+    list-style: none; /* Tira as bolinhas da lista */
+}
+
+.menu li {
+    margin: 0 15px;
+}
+
+/* Cor e estilo dos links do menu */
+.menu a {
+    color: white;
+    text-decoration: none; /* Tira o sublinhado dos links */
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.menu a:hover {
+    color: #bbdefb; /* Um azul claro quando passa o mouse por cima */
+}
+
+/* Configuração de cada "slide" do seu site */
+.secao-site {
+    padding: 100px 20px 50px 20px; /* O espaço extra no topo é para o menu não tampar o texto */
+    max-width: 800px; /* Limita a largura para ficar parecido com um slide */
+    margin: 0 auto; /* Centraliza o conteúdo na tela */
+    min-height: 80vh; /* Faz cada seção ocupar uma boa parte da tela */
+}
+
+h1 {
+    color: #1565c0; /* Azul escuro para os títulos principais */
+    margin-bottom: 10px;
+    font-size: 2.5em;
+}
+
+h2 {
+    color: #2e7d32; /* Verde para os subtítulos */
+    margin-bottom: 20px;
+}
+
+ul {
+    margin-left: 20px;
+    margin-top: 15px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+/* Uma seção com fundo diferente para dar destaque */
+.destaque-azul {
+    background-color: #e3f2fd; /* Fundo azul bem clarinho */
+    border-radius: 10px;
+    padding: 100px 40px;
+}
+
+/* Estilo do nosso botão interativo */
+button {
+    background-color: #1565c0; /* Fundo azul */
+    color: white;
+    border: none;
+    padding: 15px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    border-radius: 5px;
+    margin-top: 15px;
+    transition: 0.3s; /* Faz a mudança de cor ser suave */
+}
+
+/* Quando passa o mouse no botão, ele fica verde */
+button:hover {
+    background-color: #2e7d32; 
+}
+
+/* Aqui vem o Design Responsivo (Adaptação para Celulares) */
+@media (max-width: 600px) {
+    /* Se a tela for pequena (celular), diminui os textos e o menu */
+    .menu {
+        flex-direction: column; /* Coloca o menu em formato de lista em pé */
+        text-align: center;
+    }
+    .menu li {
+        margin: 5px 0;
+    }
+    h1 {
+        font-size: 2em;
+    }
+}
